@@ -8,9 +8,9 @@ Part-time Associate AI Engineer on Marriott International's Platform Generative 
 
 ### [RepoRipple](https://github.com/adiarora06/RepoRipple)
 
-A local-first change-impact analyzer that traces reverse dependencies across Python and modern JavaScript/TypeScript projects, recommends focused tests, and produces review-ready Markdown, JSON, and visual impact maps.
+A local-first change-impact analyzer that traces reverse dependencies across Python and modern JavaScript/TypeScript projects, recommends focused tests, and produces review-ready Markdown, JSON, and visual impact maps, verified across Python 3.11–3.14.
 
-[Case study](https://www.adiarora.dev/open-source/reporipple) · [PyPI](https://pypi.org/project/reporipple/) · [Source](https://github.com/adiarora06/RepoRipple) · [MCP setup](https://github.com/adiarora06/RepoRipple/blob/v0.6.0/docs/mcp.md) · [v0.6.0](https://github.com/adiarora06/RepoRipple/releases/tag/v0.6.0)
+[Case study](https://www.adiarora.dev/open-source/reporipple) · [PyPI](https://pypi.org/project/reporipple/) · [Source](https://github.com/adiarora06/RepoRipple) · [MCP setup](https://github.com/adiarora06/RepoRipple/blob/v0.6.1/docs/mcp.md) · [v0.6.1](https://github.com/adiarora06/RepoRipple/releases/tag/v0.6.1)
 
 ### [TokenOptimizer](https://github.com/adiarora06/TokenOptimizer)
 
